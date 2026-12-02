@@ -1,0 +1,518 @@
+{
+  "name": "Singapore",
+  "slug": "singapore",
+  "iso2": "SG",
+  "accent": "#EF3340",
+  "capital": "Singapore",
+  "officialName": "Republic of Singapore",
+  "tagline": "Istana and ministry desks for the Lawrence Wong Cabinet",
+  "population": "About 6.0 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "English",
+    "Malay",
+    "Mandarin",
+    "Tamil"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Uses the Wong Cabinet's ministries and the boards that actually hold the file",
+    "Names CHAS, MediShield Life, SkillsFuture, HDB, IRAS, ICA and ComCare",
+    "Routes by planning area, from Tampines and Jurong West to Woodlands and Bedok"
+  ],
+  "priorityServices": [
+    "moh",
+    "moe",
+    "mof",
+    "mom",
+    "mnd",
+    "mha"
+  ],
+  "nationalFocus": "Singpass transactions into MOH, MOE, MOM, HDB, IRAS, ICA and LTA.",
+  "geo": {
+    "levels": [
+      "Region",
+      "Planning area",
+      "Subzone"
+    ],
+    "regions": [
+      {
+        "name": "East",
+        "districts": [
+          {
+            "name": "Tampines",
+            "areas": [
+              "Tampines East",
+              "Tampines West"
+            ]
+          },
+          {
+            "name": "Bedok",
+            "areas": [
+              "Bedok North",
+              "Bedok South"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "West",
+        "districts": [
+          {
+            "name": "Jurong West",
+            "areas": [
+              "Boon Lay",
+              "Pioneer"
+            ]
+          },
+          {
+            "name": "Choa Chu Kang",
+            "areas": [
+              "Yew Tee",
+              "Teck Whye"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "North",
+        "districts": [
+          {
+            "name": "Woodlands",
+            "areas": [
+              "Woodlands East",
+              "Marsiling"
+            ]
+          },
+          {
+            "name": "Sembawang",
+            "areas": [
+              "Sembawang",
+              "Admiralty"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Central",
+        "districts": [
+          {
+            "name": "Bishan",
+            "areas": [
+              "Bishan East",
+              "Marymount"
+            ]
+          },
+          {
+            "name": "Toa Payoh",
+            "areas": [
+              "Toa Payoh Central",
+              "Lorong 8"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The President is head of state. The Prime Minister leads the Cabinet and must command the confidence of Parliament.",
+  "executive": "President Tharman Shanmugaratnam is head of state. Lawrence Wong is Prime Minister and Minister for Finance. Checked 2 December 2026.",
+  "repoDescription": "Singapore citizen desk for Prime Minister Lawrence Wong's Cabinet, including the Ministry of Health, the Housing and Development Board, IRAS, and the Immigration and Checkpoints Authority.",
+  "sources": [
+    "https://www.pmo.gov.sg/",
+    "https://www.moh.gov.sg/"
+  ],
+  "ministries": [
+    {
+      "slug": "moh",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The Ministry of Health, with the Agency for Integrated Care and the CPF Board, runs CHAS, MediShield Life, CareShield Life and the polyclinics.",
+      "services": [
+        {
+          "name": "CHAS application",
+          "description": "Apply for a Community Health Assist Scheme card for subsidised GP care."
+        },
+        {
+          "name": "MediShield Life claim question",
+          "description": "Ask why a MediShield Life claim was not applied to a hospital bill."
+        },
+        {
+          "name": "Polyclinic referral",
+          "description": "Ask a polyclinic for a referral into a public specialist clinic."
+        }
+      ],
+      "commonIssues": [
+        "CHAS refused because the household income on IRAS does not match",
+        "Claim missing the hospital case number",
+        "Referral has no polyclinic number"
+      ],
+      "documentTips": [
+        "IRAS and MOH must see the same household.",
+        "Quote the hospital and the admission dates."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a CHAS card",
+          "steps": [
+            {
+              "title": "Check IRAS first",
+              "body": "A GP clinic cannot override the income test."
+            },
+            {
+              "title": "Quote the case number",
+              "body": "A hospital name alone can match many bills."
+            },
+            {
+              "title": "Keep the referral",
+              "body": "An unsigned slip is not an appointment."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "moe",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education runs primary-school registration, secondary posting and SkillsFuture Singapore.",
+      "services": [
+        {
+          "name": "Primary 1 registration",
+          "description": "Register a child for Primary 1 in the phase that matches the family's link to the school."
+        },
+        {
+          "name": "SkillsFuture claim",
+          "description": "Claim SkillsFuture Credit for an approved course."
+        },
+        {
+          "name": "School-transfer request",
+          "description": "Ask a school about a transfer between planning areas."
+        }
+      ],
+      "commonIssues": [
+        "Phase used does not match the sibling or alumni link claimed",
+        "Course is not on the SkillsFuture list",
+        "Transfer refused because the address in Singpass is old"
+      ],
+      "documentTips": [
+        "The birth certificate and the parent's Singpass identity are required.",
+        "Check the course code before you pay."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register a child for Primary 1",
+          "steps": [
+            {
+              "title": "Pick the correct phase",
+              "body": "A later phase cannot repair a wrong claim."
+            },
+            {
+              "title": "Check the course code",
+              "body": "A private brochure is not an approved course."
+            },
+            {
+              "title": "Update Singpass",
+              "body": "The school reads the address there."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "mof",
+      "name": "Ministry of Finance",
+      "icon": "Receipt",
+      "description": "The Ministry of Finance, held by Prime Minister Lawrence Wong, steers IRAS for income tax, property tax and GST registration.",
+      "services": [
+        {
+          "name": "IRAS filing question",
+          "description": "Ask IRAS about an individual income-tax assessment for a named year."
+        },
+        {
+          "name": "GST registration",
+          "description": "Register a business for GST once the turnover rule is met."
+        },
+        {
+          "name": "Property-tax question",
+          "description": "Ask IRAS about a property-tax bill on an HDB flat or a private property."
+        }
+      ],
+      "commonIssues": [
+        "Assessment uses a Singpass the taxpayer can no longer open",
+        "Registration name differs from the ACRA record",
+        "Bill still in a previous owner's name"
+      ],
+      "documentTips": [
+        "Have the assessment number from the last letter.",
+        "The UEN and the IRAS name must be the same entity."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask IRAS about an assessment",
+          "steps": [
+            {
+              "title": "Quote the year",
+              "body": "IRAS will not discuss every year in one file."
+            },
+            {
+              "title": "Match the UEN",
+              "body": "A shop name alone is not the taxable person."
+            },
+            {
+              "title": "Quote the reference",
+              "body": "Paying the bill does not transfer the name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mom",
+      "name": "Ministry of Manpower",
+      "icon": "Briefcase",
+      "description": "The Ministry of Manpower issues Employment Passes, S Passes and Work Permits and holds CPF contribution questions with the CPF Board.",
+      "services": [
+        {
+          "name": "Work-pass status",
+          "description": "Check a work-pass application an employer has lodged."
+        },
+        {
+          "name": "CPF contribution query",
+          "description": "Ask why an employer CPF contribution is missing."
+        },
+        {
+          "name": "Work-injury claim pointer",
+          "description": "Ask whether a work-injury claim sits with MOM or with the insurer."
+        }
+      ],
+      "commonIssues": [
+        "Status request missing the application number",
+        "Contribution posted to a previous account",
+        "Claim sent with no employer"
+      ],
+      "documentTips": [
+        "Quote the FIN or the application number.",
+        "Quote the employer and the month."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a work-pass application",
+          "steps": [
+            {
+              "title": "Quote the application",
+              "body": "A name search is not reliable."
+            },
+            {
+              "title": "Quote the month",
+              "body": "The Board will not review a whole career in one visit."
+            },
+            {
+              "title": "Name the employer",
+              "body": "A clinic note without the employer is incomplete."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mnd",
+      "name": "Ministry of National Development",
+      "icon": "Home",
+      "description": "The Ministry of National Development's Housing and Development Board runs BTO sales, resale and the lease, and URA holds planning.",
+      "services": [
+        {
+          "name": "BTO application",
+          "description": "Apply for a Build-To-Order flat in a named planning area."
+        },
+        {
+          "name": "Resale completion question",
+          "description": "Ask HDB what is left before a resale completion."
+        },
+        {
+          "name": "Lease-buyback enquiry",
+          "description": "Ask whether a household can use the Lease Buyback Scheme."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the nucleus family documents",
+        "File missing the option-to-purchase number",
+        "Enquiry sent without the flat type"
+      ],
+      "documentTips": [
+        "Every applicant needs Singpass and the required family link.",
+        "Quote that number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a BTO flat",
+          "steps": [
+            {
+              "title": "Name the planning area",
+              "body": "Tampines and Woodlands are different sales launches."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A block number can match many flats."
+            },
+            {
+              "title": "Name the flat type",
+              "body": "A general question is not an application."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mha",
+      "name": "Ministry of Home Affairs",
+      "icon": "Shield",
+      "description": "The Ministry of Home Affairs' Immigration and Checkpoints Authority issues passports and handles identity services that sit with Singpass.",
+      "services": [
+        {
+          "name": "Passport application",
+          "description": "Apply for a Singapore passport with ICA."
+        },
+        {
+          "name": "Identity-card replacement",
+          "description": "Replace a national identity card after a loss or a change."
+        },
+        {
+          "name": "Long-term visit pass status",
+          "description": "Check a long-term visit pass already lodged."
+        }
+      ],
+      "commonIssues": [
+        "Photograph rejected for the published specification",
+        "Replacement blocked because a police report number is missing",
+        "Status request missing the FIN"
+      ],
+      "documentTips": [
+        "The name must match the identity card.",
+        "The report number is required when the card was lost."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a Singapore passport",
+          "steps": [
+            {
+              "title": "Match the identity card",
+              "body": "A different name needs the deed poll first."
+            },
+            {
+              "title": "Keep the report number",
+              "body": "ICA will not print a card on a verbal loss."
+            },
+            {
+              "title": "Quote the FIN",
+              "body": "A name search is not reliable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mot",
+      "name": "Ministry of Transport",
+      "icon": "Train",
+      "description": "The Ministry of Transport's Land Transport Authority holds vehicle quotas, ERP and public-transport concession cards.",
+      "services": [
+        {
+          "name": "COE bidding question",
+          "description": "Ask how a Certificate of Entitlement bid is lodged for a stated vehicle category."
+        },
+        {
+          "name": "Concession-card application",
+          "description": "Apply for a public-transport concession card."
+        },
+        {
+          "name": "Vehicle-transfer question",
+          "description": "Ask what LTA needs before a vehicle changes owner."
+        }
+      ],
+      "commonIssues": [
+        "Bid missing the category",
+        "Application refused because the identity card address is old",
+        "Transfer still in the seller's name"
+      ],
+      "documentTips": [
+        "Name the category and the bidder's identity.",
+        "Update the address first if LTA says so."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask about a COE bid",
+          "steps": [
+            {
+              "title": "Name the category",
+              "body": "A car and a motorcycle are not the same bid."
+            },
+            {
+              "title": "Update the address",
+              "body": "The card follows that record."
+            },
+            {
+              "title": "Use both identities",
+              "body": "Paying a fee does not transfer the name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "msf",
+      "name": "Ministry of Social and Family Development",
+      "icon": "HandHeart",
+      "description": "The Ministry of Social and Family Development runs ComCare and the family-service offices in the towns.",
+      "services": [
+        {
+          "name": "ComCare application",
+          "description": "Apply for ComCare short-to-medium-term assistance through the Social Service Office for your planning area."
+        },
+        {
+          "name": "Family-service referral",
+          "description": "Ask for a referral to a family service centre."
+        },
+        {
+          "name": "Grant complaint",
+          "description": "Report a missed ComCare payment."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the household income documents",
+        "Referral sent to the wrong town",
+        "Complaint has no case number and no month"
+      ],
+      "documentTips": [
+        "IRAS and CPF figures are what the office checks.",
+        "Name the planning area."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for ComCare assistance",
+          "steps": [
+            {
+              "title": "Name the planning area",
+              "body": "Tampines and Bedok are different Social Service Offices."
+            },
+            {
+              "title": "Name the town",
+              "body": "A central hotline will still send you to the local centre."
+            },
+            {
+              "title": "Quote the month",
+              "body": "A general complaint with no month is closed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
